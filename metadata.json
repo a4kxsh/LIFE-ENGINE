@@ -1,0 +1,6 @@
+{
+  "name": "Life Engine",
+  "description": "Brutalist, high-performance personal habit tracker, statistics engine, Pomodoro timer, mood journal, and AI productivity coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
